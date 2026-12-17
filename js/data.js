@@ -689,8 +689,8 @@ const favIds = new Set([
 
 const featured = {
   s1: ["bot", "florella", "pain", "wheelbr"],
-  s3: ["smith", "tinta", "vidro", "rest"],
-  s4: ["candle", "christmas", "nightgames", "typical"],
+  s3: ["smith", "tinta", "arcade", "escape"],
+  s4: ["candle", "elegant", "nightgames", "typical"],
   d3: ["cafe", "paint", "ema", "rest"],
 };
 const forecast = {
