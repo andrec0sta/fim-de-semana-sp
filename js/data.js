@@ -26,6 +26,11 @@ const options = {
     location: "Campo Belo",
     link: "https://cafeterias.com.br/sp/sao-paulo/campo-belo/ukiyo-e",
     place: "Ukiyo-e Café & Arte Campo Belo",
+    photo: [
+      "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2f/bc/fe/27/caption.jpg?h=600&s=1&w=600",
+      "Foto ilustrativa · Tripadvisor",
+      "https://www.tripadvisor.com/Restaurant_Review-g297390-d24190102-Reviews-The_Bean_Embassy-Siem_Reap_Siem_Reap_Province.html",
+    ],
   },
   jardim: {
     name: "O Jardim – Café e Brunch",
@@ -78,6 +83,11 @@ const options = {
     location: "Vila Nova Conceição",
     tag: "Cafés especiais",
     place: "Il Barista São Paulo Ibirapuera",
+    photo: [
+      "https://media-cdn.tripadvisor.com/media/photo-s/13/8f/e0/7c/photo0jpg.jpg",
+      "Il Barista · foto ilustrativa / Tripadvisor",
+      "https://www.tripadvisor.com.br/Restaurant_Review-g303631-d8420197-Reviews-Il_Barista_Cafes_Especiais-Sao_Paulo_State_of_Sao_Paulo.html",
+    ],
   },
   bot: {
     name: "Botanikafé Ibirapuera",
@@ -141,12 +151,22 @@ const options = {
     name: "Sem almoço separado",
     desc: "Se o brunch for caprichado, a gente come mais tarde.",
     location: "Sem deslocamento",
+    photo: [
+      "https://images.unsplash.com/photo-1638115934281-ead57825e426?w=600&q=75",
+      "Foto ilustrativa · Unsplash",
+      "https://unsplash.com/photos/a-tray-with-a-variety-of-food-on-it-B26hgKMcrC4",
+    ],
   },
   vista: {
     name: "Vista Ibirapuera",
     desc: "Restaurante panorâmico no MAC USP.",
     location: "Ibirapuera",
     place: "Vista Restaurante Ibirapuera",
+    photo: [
+      "https://www.guiadasemana.com.br/contentFiles/image/opt_w1180h738/2018/05/FEA/57098_337157-789692-vista-restaurante-foto-rubens-kato-6-1.jpg",
+      "Rubens Kato / Guia da Semana",
+      "https://www.guiadasemana.com.br/restaurantes/galeria/conheca-o-vista-novo-restaurante-no-rooftop-do-museu-de-arte-contemporanea",
+    ],
   },
   smith: {
     name: "Smithsonian – Viagem pelo Cosmos",
@@ -250,9 +270,9 @@ const options = {
     link: "https://www.institutotomieohtake.org.br/casa-atelie-tomie-ohtake/",
     place: "Casa-ateliê Tomie Ohtake Campo Belo",
     photo: [
-      "https://s2-casaejardim.glbimg.com/QnBGEvW4M0gWLqx7cuZ7rSmff3g%3D/filters%3Aformat%28jpeg%29/https%3A/i.s3.glbimg.com/v1/AUTH_a0b7e59562ef42049f4e191fe476fe7d/internal_photos/bs/2025/g/i/KPdT0bTMujceLEtSKtOA/casa-tomie-ohtake-divulgacao-aberto3-casaejardim.jpg",
-      "Casa e Jardim / ABERTO",
-      "https://revistacasaejardim.globo.com/arquitetura/noticia/2025/03/casa-atelie-de-tomie-ohtake-e-um-marco-da-arquitetura-brutalista-de-sp.ghtml",
+      "https://static.wixstatic.com/media/e5628e_bf1078527bdd4fed959b65aa6cc23a13~mv2.jpg/v1/fill/w_980%2Ch_613%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_auto/e5628e_bf1078527bdd4fed959b65aa6cc23a13~mv2.jpg",
+      "Docomomo SP",
+      "https://www.nucleodocomomosp.com.br/patrimonio-paulista/resid%C3%AAncia-tomie-ohtake",
     ],
   },
   vidro: {
@@ -285,24 +305,44 @@ const options = {
     name: "Tarde tranquila em casa",
     desc: "Uma sobremesa, música e tempo pra ficar de bobeira juntos.",
     location: "Em casa",
+    photo: [
+      "https://midias.correio24horas.com.br/2026/03/25/decoracao-que-e-a-cara-de-cancer-sala-super-aconchegante-com-luz-quente-3201381-article.webp",
+      "Foto ilustrativa · Correio",
+      "https://www.correio24horas.com.br/em-alta/chega-de-carregar-o-passado-touro-cancer-escorpiao-e-aquario-recebem-hoje-26-de-marco-um-sinal-forte-do-universo-para-recomecar-e-seguir-em-frente-0326",
+    ],
   },
   dom: {
     name: "Dom Aldo",
     desc: "Jantar em bistrô franco-italiano. Confirmar funcionamento e reserva.",
     location: "Itaim Bibi",
     place: "Dom Aldo",
+    photo: [
+      "https://s2-quem.glbimg.com/oiJGVBet_zLkdZ6u3nQW4AX9azY%3D/0x0%3A1772x1181/1000x0/smart/filters%3Astrip_icc%28%29/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2023/x/A/YVaK5ZT36zhRd7yVr29w/dom-aldo-fachada-credito-ricardo-dangelo.jpg",
+      "Ricardo D’Angelo / Quem",
+      "https://revistaquem.globo.com/comida/noticia/2023/07/dom-aldo-bistro-traz-receitas-franco-italianas-em-ambiente-charmoso.ghtml",
+    ],
   },
   journal: {
     name: "Café Journal",
     desc: "Jantar contemporâneo em Moema.",
     location: "Moema",
     place: "Café Journal Moema",
+    photo: [
+      "https://www.guiadasemana.com.br/contentFiles/system/pictures/2012/3/44335/original/cafe-journal-01.jpg",
+      "Guia da Semana",
+      "https://www.guiadasemana.com.br/sao-paulo/restaurantes/estabelecimento/cafe-journal",
+    ],
   },
   bardega: {
     name: "Bardega",
     desc: "Wine bar e degustação.",
     location: "Itaim Bibi",
     place: "Bardega",
+    photo: [
+      "https://images.squarespace-cdn.com/content/v1/59d68fe3017db263203e4b79/2d73f223-a977-4853-876c-79dea27c6550/Captura%2Bde%2BTela%2B2023-03-10%2B%C3%A0s%2B16.01.25.png",
+      "Ingresse",
+      "https://sobre.ingresse.com/bares-para-happy-hour",
+    ],
   },
   candle: {
     name: "Jantar + Candlelight de Natal",
@@ -346,6 +386,11 @@ const options = {
     location: "Ipiranga",
     link: "https://www.nicopastabasta.com.br/reservas",
     place: "Nico Pasta Basta Ipiranga",
+    photo: [
+      "https://www.robertomigotto.com.br/_imgs/projetos/021.jpg",
+      "Roberto Migotto",
+      "https://www.robertomigotto.com.br/projetos/comercial/1",
+    ],
   },
   cafe: {
     name: "Café e sobremesa",
@@ -363,9 +408,9 @@ const options = {
     tag: "Museu",
     place: "Casa Museu Ema Klabin",
     photo: [
-      "https://load.websg.app.br/revistakdea360.com.br/image?h=675&output=jpg&src=https%3A%2F%2Frevistakdea360.com.br%2Fimages%2Fnoticias%2F41507%2F08013443_fotografo_.jpg&w=1200",
-      "Revista Kdea 360",
-      "https://revistakdea360.com.br/noticia/41507/ferias-de-janeiro-na-casa-museu-ema-klabin-arte-arqueologia-memoria-e-experiencias-para-toda-a-familia/amp",
+      "https://conteudo.imguol.com.br/c/entretenimento/87/2024/01/26/mansoes-no-estilo-de-saltburn---casa-museu-ema-klabin-1706279338534_v2_615x470.jpg",
+      "UOL",
+      "https://www.uol.com.br/nossa/noticias/redacao/2024/01/30/conheca-sete-lugares-para-visitar-e-se-sentir-dentro-do-filme-saltburn.htm",
     ],
   },
   paint: {
@@ -394,6 +439,11 @@ const options = {
     location: "Vila Olímpia",
     tag: "~1 h",
     place: "Villa Bowling Vila Olímpia",
+    photo: [
+      "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/10/e3/05/1c/photo4jpg.jpg?h=400&s=1&w=700",
+      "Tripadvisor",
+      "https://www.tripadvisor.com.br/Attraction_Review-g303631-d7212935-Reviews-Villa_Bowling_Vila_Olimpia-Sao_Paulo_State_of_Sao_Paulo.html",
+    ],
   },
   vr: {
     name: "Gravity VR",
@@ -402,11 +452,21 @@ const options = {
     tag: "Conferir unidade",
     sensory: "Estímulo visual intenso",
     place: "Gravity VR Moema",
+    photo: [
+      "https://media-cdn.tripadvisor.com/media/photo-s/1b/06/0f/42/local-do-inicio-da-acao.jpg",
+      "Tripadvisor",
+      "https://www.tripadvisor.com.br/Attraction_Review-g303631-d19258272-Reviews-Gravity_VR-Sao_Paulo_State_of_Sao_Paulo.html",
+    ],
   },
   massage: {
     name: "Massagem para casal",
     desc: "Uma pausa pra relaxar juntos. A gente escolhe o spa e reserva.",
     location: "Spa a definir",
+    photo: [
+      "https://vilamadalena.espacogirassol.com/userfiles/_thumbs/listagem/massagem-casal-macas-paralelas-vila-madalena-brooklin-jardins-11.jpg",
+      "Foto ilustrativa · Espaço Girassol",
+      "https://vilamadalena.espacogirassol.com/categorias/day-spa-casal.aspx",
+    ],
   },
   farol: {
     name: "Farol Santander",
@@ -463,11 +523,21 @@ const options = {
     location: "Moema",
     tag: "Conferir oficina",
     place: "Novelaria Knit Café Moema",
+    photo: [
+      "https://images.tcdn.com.br/img/editor/up/1097626/BANNER_SITE_QUEM_SOMOS.jpg",
+      "Novelaria",
+      "https://novelaria.commercesuite.com.br/quem-somos-",
+    ],
   },
   malas: {
     name: "Arrumar as coisas da viagem",
     desc: "Vamos deixar um tempinho pra arrumar as malas e sair sem correria.",
     location: "Em casa",
+    photo: [
+      "https://images.ctfassets.net/rc3dlxapnu6k/6P2t1RBUlOW0XBWCqMuU8b/e2e59bd21306e2142bb020258d8e31a9/Valise-ouverte_lit.jpg?fm=webp&q=50&w=600",
+      "Foto ilustrativa · Tourlane",
+      "https://www.tourlane.fr/amerique-du-sud/colombie/preparer-son-voyage/",
+    ],
   },
   typical: {
     name: "Escolher um tipo de comida",
@@ -479,11 +549,21 @@ const options = {
     desc: "Padaria tradicional do Campo Belo, boa para um café rápido antes do trabalho.",
     location: "Campo Belo",
     place: "Colonial Pães e Doces Campo Belo",
+    photo: [
+      "https://img02.restaurantguru.com/c896-Colonial-Breads-and-Pastries-Sao-Paulo-dishes.jpg",
+      "Restaurant Guru",
+      "https://restaurantguru.com.br/Colonial-Sao-Paulo",
+    ],
   },
   nearhome: {
     name: "Almoçar perto de casa",
     desc: "Que tal ir a pé a algum lugar aqui no Campo Belo?",
     location: "Campo Belo",
+    photo: [
+      "https://www.guiadasemana.com.br/contentFiles/image/2023/09/FEA/71161_image006-1.jpg",
+      "Foto ilustrativa · Guia da Semana",
+      "https://www.guiadasemana.com.br/stories/71161/",
+    ],
   },
   nightgames: {
     name: "Noite de jogos",
